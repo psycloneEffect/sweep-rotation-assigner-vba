@@ -1,0 +1,8 @@
+{
+	// Barretta: push/pull between this workspace and the Excel workbook, plus VBA lint.
+	// VBA (serkonda7): syntax highlighting and language configuration for .bas/.cls/.frm files.
+	"recommendations": [
+		"Mikoshiba-Kyu.vscode-barretta",
+		"serkonda7.vscode-vba"
+	]
+}

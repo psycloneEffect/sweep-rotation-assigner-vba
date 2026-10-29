@@ -1,0 +1,21 @@
+{
+	// Highlight exported VBA source as "vba" (provided by the serkonda7.vscode-vba extension)
+	// instead of VS Code's built-in "vb" (.NET Visual Basic) grammar.
+	"files.associations": {
+		"*.bas": "vba",
+		"*.cls": "vba",
+		"*.frm": "vba"
+	},
+	"[vba]": {
+		"editor.tabSize": 4,
+		"editor.insertSpaces": true,
+		// VBA line-continuation ("_") requires a trailing space before the underscore;
+		// trimming trailing whitespace on save would silently break continued statements.
+		"files.trimTrailingWhitespace": false
+	},
+	// Barretta (Excel <-> VS Code push/pull) settings, aligned with Rubberduck-managed modules.
+	"barretta.vbaEncoding": "Shift-JIS",
+	"barretta.pull.encodingToUtf8": true,
+	"barretta.vbaLint.enable": true,
+	"barretta.vbaLint.processOnSave": true
+}
